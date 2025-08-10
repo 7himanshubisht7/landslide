@@ -1,0 +1,24 @@
+Georeferencing and Calibration
+
+Georeferencing:
+
+This means adjusting the SAR image so that it matches a specific location on the Earth. It helps to ensure that when you look at the image, you know exactly where it corresponds to on a map.
+
+Calibration:
+
+This is the process of correcting any errors in the image that may have happened because of how the satellite moves or other technical issues. This ensures that the data from the SAR image is accurate and reliable.
+
+Why is it Important?
+
+When a satellite captures an image of the Earth, it can be affected by things like:
+
+The angle at which it takes the picture (if it’s tilted).
+The distance from the ground (if it’s too far away, details can be blurry).
+Movement of the satellite (if the satellite is moving quickly, it can create distortions).
+
+Example to Illustrate
+Imagine you are taking a photo of a park from a tall building. If you take the picture while leaning to one side, the photo may look distorted and won’t accurately show how the park looks in real life.
+
+Here’s how it relates to SAR images:
+Before Calibration: The SAR image might show the park looking skewed or stretched because of the satellite's position and movement when capturing the image.
+After Calibration: You adjust the image to correct those distortions, so it accurately reflects the park’s shape and layout. Now, when you overlay it on a map, it lines up correctly with real-world coordinates.
